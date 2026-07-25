@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "مهدکودک مهر و ماه",
+    "slug": "mehr-o-mah",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4CAF50"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mehromah.kindergarten"
+    },
+    "android": {
+      "package": "com.mehromah.kindergarten"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f636255f-f3e9-42ac-9f55-ede33e11d391"
+      }
+    },
+    "plugins": [
+      "expo-build-properties"
+    ]
+  }
+}
