@@ -1,4 +1,4 @@
-name: Build APK
+name: Build APK with EAS
 
 on:
   push:
@@ -13,8 +13,8 @@ jobs:
         with:
           node-version: 20
       - run: npm install
-      - run: npx expo export --platform android
+      - run: npx eas-cli build -p android --profile preview --non-interactive
       - uses: actions/upload-artifact@v4
         with:
-          name: app-debug
-          path: dist/
+          name: app-apk
+          path: build/
